@@ -1,7 +1,13 @@
 > **Note**: For command permissions, see **[Permissions](https://github.com/cloudnode-pro/BankAccounts/wiki/Permissions)**.
 
 # `/bank`
+
 This command shows which version of the plugin you are using. It is highly recommended to always use the latest version so that you do not miss out on bug fixes and security patches.
+
+## `/bank help`
+
+Show all commands that you have permissions for.
+
 
 ## `/bank balance`
 
