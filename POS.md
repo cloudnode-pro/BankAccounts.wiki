@@ -7,3 +7,5 @@ The seller can cancel or delete the POS by breaking the chest or by opening it a
 To create a POS, see [Commands](https://github.com/cloudnode-pro/BankAccounts/wiki/Commands#pos-account-price-description).
 
 ![POS](https://github.com/cloudnode-pro/BankAccounts/assets/66572326/7afcaf44-b74f-47b9-8279-8ebd0bd8acc1)
+![Confirm POS purchase](https://github.com/cloudnode-pro/BankAccounts/assets/66572326/7215bc55-cb9e-42d1-a7ba-d63d69038400)
+
