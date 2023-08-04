@@ -80,6 +80,15 @@ Arguments:
 
 Create a bank card
 
+## `/bank whois <account>`
+
+Aliases: `who`, `info`.
+
+Arguments:
+ - `account` — Required. Account ID. The account to return information about
+
+Check information about the account such as account owner and type.
+
 ## `/bank delete <account>`
 
 Arguments:
