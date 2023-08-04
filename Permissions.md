@@ -7,6 +7,7 @@
 | `bank.history`                  | `transactions` | List transactions for an account you own                                                  | `default`         |
 | `bank.account.create`           | `create`       | Create a new account                                                                      | `default`         |
 | `bank.instrument.create`        | `instrument`   | Create an instrument (bank card)                                                          | `default`         |
+| `bank.whois`                    | `whois`        | Get basic information about an account                                                    | `default`         |
 | `bank.set.name`                 | `setname`      | Set the name of an account                                                                | `default`         |
 | `bank.delete`                   | `delete`       | Delete an account                                                                         | `default`         |
 | `bank.pos.create`               | `pos`          | Create a new POS                                                                          | `default`         |
