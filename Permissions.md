@@ -13,6 +13,7 @@
 | `bank.pos.create`               | `pos`          | Create a new POS                                                                          | `default`         |
 | `bank.pos.use`                  |                | Buy items from a POS                                                                      | `default`         |
 | `bank.reload`                   | `reload`       | Reload the plugin                                                                         | `admin`           |
+| `bank.history.other`            | `transactions` | List transactions of accounts owned by another player                                     | `admin`           |
 | `bank.account.create.other`     | `create`       | Create a new account for another player                                                   | `admin`           |
 | `bank.account.create.bypass`    | `create`       | Bypass the maximum account limit                                                          | `admin`           |
 | `bank.instrument.create.other`  | `instrument`   | Create an instrument for account you don't own. Also allows giving cards to other players | `admin`           |
@@ -25,4 +26,4 @@
 | `bank.pos.create.other`         | `pos`          | Create a new POS for another player's account                                             | `admin`           |
 | `bank.pos.create.personal`      | `pos`          | Bypass config option `pos.allow-personal = false`                                         | `admin`           |
 | `bank.pos.use.other`            |                | Buy items from a POS without being the card's account owner                               | `admin`           |
-| `bank.history.other`            | `transactions` | List transactions of accounts owned by another player                                     | `admin`           |
+| `bank.notify-update`            |                | Get notified when a new version of the plugin is available                                | `admin`           |
