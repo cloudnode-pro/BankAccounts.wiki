@@ -7,4 +7,5 @@ Welcome to the BankAccounts wiki!
  - Show history of all transactions
  - [POS](https://github.com/cloudnode-pro/BankAccounts/wiki/POS) (chest shop for bundles).
  - Per-account bank cards to simplify paying with the account you want to use
+ - Transactions history
  - Remote DB support (MariaDB)
