@@ -3,6 +3,87 @@ Here you can find translations of the plugin‘s messages that you can paste int
 <details>
 <summary>
 
+## German (Deutsch) `de`</summary>
+
+```yaml
+command-usage: "<yellow>(!) Verwendung:</yellow> <white>/<command> <arguments></white>"
+errors:
+    no-accounts: "<red>(!) Du hast keine Bankkonten.</red>"
+    no-permission: "<red>(!) Du hast keine Berechtigung, diesen Befehl zu verwenden.</red>"
+    account-not-found: "<red>(!) Konto nicht gefunden.</red>"
+    unknown-command: "<red>(!) Unbekannter Befehl. Versuche <click:suggest_command:/bank help><gray>/bank help</gray></click>.</red>"
+    max-accounts: "<red>(!) Du kannst nicht mehr als <limit> <type>-Konten eröffnen.</red>"
+    rename-personal: "<red>(!) Du kannst persönliche Konten nicht umbenennen.</red>"
+    not-account-owner: "<red>(!) Du bist nicht der Eigentümer dieses Kontos.</red>"
+    frozen: "<gold>(!) Das <account-type>-Konto <gray><account> (<account-id>)</gray> ist eingefroren. Überweisungen von oder zu diesem Konto sind nicht möglich.</gold>"
+    same-from-to: "<red>(!) Die Von- und Bis-Konten müssen unterschiedlich sein.</red>"
+    transfer-self-only: "<red>(!) Du kannst nur zwischen deinen eigenen Konten überweisen.</red>"
+    transfer-other-only: "<red>(!) Du kannst keine Überweisungen zwischen deinen eigenen Konten durchführen.</red>"
+    invalid-number: "<red>(!) Ungültige Nummer: <gray><number></gray></red>"
+    negative-transfer: "<red>(!) Der Betrag für die Überweisung muss größer als null sein.</red>"
+    insufficient-funds: "<red>(!) Dein Konto hat nicht genügend Guthaben. Du hast <gray><balance-formatted></gray></red>"
+    closing-balance: "<red>(!) Du kannst ein Konto mit einem nicht-nullen Guthaben nicht schließen. Dieses Konto hat <gray><balance-formatted></gray></red>"
+    closing-personal: "<red>(!) Du kannst dein letztes persönliches Konto nicht schließen.</red>"
+    player-only: "<red>(!) Du musst ein Spieler sein, um diesen Befehl zu verwenden.</red>"
+    player-not-found: "<red>(!) Spieler nicht gefunden.</red>"
+    instrument-requires-item: "<red>(!) Du musst <gray>x1 <material></gray> in deinem Inventar haben, um eine Bankkarte zu erstellen.</red>"
+    target-inventory-full: "<red>(!) Das Inventar von <gray><player></gray> ist voll.</red>"
+    block-too-far: "<red>(!) Der ausgewählte Block ist zu weit entfernt.</red>"
+    pos-already-exists: "<red>(!) An dieser Stelle existiert bereits ein POS.</red>"
+    pos-not-chest: "<red>(!) Der ausgewählte Block ist keine Truhe.</red>"
+    pos-empty: "<red>(!) Die Truhe ist leer. POS abgebrochen.</red>"
+    pos-invalid-card: "<red>(!) Du benötigst eine gültige Bankkarte, um POS zu verwenden.</red>"
+    pos-no-permission: "<red>(!) Du hast keine Berechtigung, POS zu verwenden.</red>"
+    card-no-permission: "<red>(!) Du kannst deine Karte hier nicht verwenden.</red>"
+    no-card: "<red>(!) Du musst deine Bankkarte halten, um dies zu verwenden.</red>"
+    pos-items-changed: "<red>(!) Die Gegenstände in der Truhe haben sich geändert. POS abgebrochen.</red>"
+    pos-create-business-only: "<red>(!) Du kannst nur mit einem Geschäftskonto ein POS erstellen.</red>"
+    disallowed-characters: "<red>(!) Der eingegebene Text enthält unzulässige Zeichen: <gray><characters></gray></red>"
+balance: |-
+    <green><account></green> <gray>(<account-type>-Konto)</gray>
+    <green>Guthaben:</green> <white><balance-formatted></white>
+    <white><i>Im Besitz von <account-owner></i></white>
+    <i><gray><click:copy_to_clipboard:<account-id>><hover:show_text:'Klicke, um die Kontonummer zu kopieren'><account-id></hover></click></gray></i>
+list-accounts:
+    header: "<green>Bankkonten</green>"
+    entry: "<dark_gray>*</dark_gray> <gray><click:run_command:/bank balance <account-id>><hover:show_text:'<white><account></white><newline><gray><account-type><dark_gray>:</dark_gray> <green><balance-formatted></green></gray><newline><gray><account-id></gray><newline><gray>Klicke, um anzuzeigen'></hover></click><dark_gray>:</dark_gray> <white><balance-short></white></gray>"
+reload: "<green>(!) Plugin-Konfiguration neu geladen</green>"
+account-created: "<green>(!) <account-type>-Konto erfolgreich erstellt: <account></green> <click:run_command:/bank balance <account-id>><gray>Klicke, um anzuzeigen</gray></click>"
+balance-set: "<green>(!) Guthaben von <white><account></white> <gray>(<account-type>, <account-id>)</gray> erfolgreich auf <white><balance-formatted></white> gesetzt</green>"
+name-set: "<green>(!) Konto erfolgreich umbenannt: <white><account></white>"
+account-deleted: "<green>(!) Konto erfolgreich gelöscht: <white><account></white>"
+confirm-transfer: |-
+    <green><bold>ÜBERWEISUNG BESTÄTIGEN</bold></green>
+    <green>Von:</green> <white><from-account></white> <gray>(<from-account-type>-Konto von <from-account-owner>, <from-account-id>)</gray>
+    <green>Zu:</green> <white><to-account></white> <gray>(<to-account-type>-Konto von <to-account-owner>, <to-account-id>)</gray>
+    <green>Betrag:</green> <white><amount-formatted></white>
+    <green>Beschreibung:</green> <white><description></white>
+    
+    <click:run_command:<confirm-command>><hover:show_text:'<green>Klicke, um die Überweisung zu bestätigen</green>'><green>[ICH BESTÄTIGE]</green></hover></click>
+transfer-sent: <green>(!) Erfolgreich <white><amount-formatted></white> von <hover:show_text:'<white><from-account></white><newline><gray><from-account-type><dark_gray>:</dark_gray> <green><from-balance-formatted></green></gray><newline><gray>Im Besitz von <from-account-owner></gray><newline><gray><from-account-id></gray>'><white><from-account></white></hover> nach <hover:show_text:'<white><to-account></white><newline><gray><to-account-type></gray><newline><gray>Im Besitz von <to-account-owner></gray><newline><gray><to-account-id></gray>'><white><to-account></white></hover></green> überwiesen <click:copy_to_clipboard:<transaction-id>><hover:show_text:'Klicke, um die Transaktionsnummer zu kopieren'><gray>#<transaction-id></gray></hover></click>
+transfer-received: <green>(!) Du hast <white><amount-formatted></white> von <hover:show_text:'<white><from-account></white><newline><gray><from-account-type></gray><newline><gray>Im Besitz von <from-account-owner></gray><newline><gray><from-account-id></gray>'><white><from-account></white></hover> in dein <hover:show_text:'<white><to-account></white><newline><gray><to-account-type><dark_gray>:</dark_gray> <green><to-balance-formatted></green></gray><newline><gray>Im Besitz von <to-account-owner></gray><newline><gray><to-account-id></gray>'><white><to-account></white></hover> Konto erhalten:</green> <white><description></white> <click:copy_to_clipboard:<transaction-id>><hover:show_text:'Klicke, um die Transaktionsnummer zu kopieren'><gray>(#<transaction-id>)</gray></hover></click>
+history:
+    header: "<green>Transaktionshistorie</green> <gray>(<hover:show_text:'<white><account></white><newline><gray><account-type><dark_gray>:</dark_gray> <green><balance-formatted></green></gray><newline><gray>Im Besitz von <account-owner></gray><newline><gray><account-id></gray>'><account></hover>)</gray>"
+    entry: "<hover:show_text:'<full_date>'><gray>#<transaction-id></gray></hover> <#4ade80><amount-formatted></#4ade80> <white><hover:show_text:'<white><other-account></white><newline><gray><other-account-type></gray><newline><gray>Im Besitz von <other-account-owner></gray><newline><gray><other-account-id></gray>'><other-account></hover>: <description></white> <gray>(<instrument>)</gray>"
+    footer: "<click:run_command:<cmd-prev>><hover:show_text:'<white>Vorherige Seite</white>'><green>← Vorherige</green></hover></click> <gray>Seite <page>/<max-page></gray> <click:run_command:<cmd-next>><hover:show_text:'<white>Nächste Seite</white>'><green>Nächste →</green></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click></hover></click>"
+    no-transactions: "<gray>(!) Keine Transaktionen vorhanden.</gray>"
+instrument-created: "<green>(!) Zahlungsinstrument erfolgreich erstellt.</green>"
+pos-created: "<green>(!) POS erfolgreich erstellt mit Preis <white><price-formatted></white> zur Gutschrift auf Konto <hover:show_text:'<white><account></white><newline><gray><account-type><dark_gray>:</dark_gray> <green><balance-formatted></green></gray><newline><gray>Im Besitz von <account-owner></gray><newline><gray><account-id></gray>'><white><account></white></hover>:</green> <gray><description></gray>"
+pos-removed: "<gold>(!) POS entfernt.</gold>"
+pos-purchase: "<green>(!) Erfolgreich <white><items-formatted></white> von <hover:show_text:'<white><to-account></white><newline><gray><to-account-type></gray><newline><gray>Im Besitz von <to-account-owner></gray><newline><gray><to-account-id></gray>'><white><to-account></white></hover> für <white><amount-formatted></white> gekauft. Bezahlung erfolgte von <hover:show_text:'<white><from-account></white><newline><gray><from-account-type><dark_gray>:</dark_gray> <green><from-balance-formatted></green></gray><newline><gray>Im Besitz von <from-account-owner></gray><newline><gray><from-account-id></gray>'><white><from-account></white></hover>:</green> <gray><description></gray>"
+pos-purchase-seller: "<green>(!) Erfolgreich <white><items-formatted></white> an <hover:show_text:'<white><from-account></white><newline><gray><from-account-type></gray><newline><gray>Im Besitz von <from-account-owner></gray><newline><gray><from-account-id></gray>'><white><from-account></white></hover> verkauft für <white><amount-formatted></white> am POS <gray><pos></gray>. Der Betrag ist auf Konto <hover:show_text:'<white><to-account></white><newline><gray><to-account-type><dark_gray>:</dark_gray> <green><to-balance-formatted></green></gray><newline><gray>Im Besitz von <to-account-owner></gray><newline><gray><to-account-id></gray>'><white><to-account></white></hover>:</green> <gray><description></gray>"
+whois: |-
+    <green>Konto</green> <white><account></white>
+    <gray>Im Besitz von:</gray> <white><account-owner></white>
+    <gray>Typ:</gray> <white><account-type></white>
+    <gray>ID: <click:copy_to_clipboard:<account-id>><hover:show_text:'<white>In die Zwischenablage kopieren</white>'><white><account-id></white></hover></click></gray>
+update-available: "<hover:show_text:'<white>Klicke, um das Update anzuzeigen</white><newline><gray> - Änderungsprotokoll & Versionshinweise<newline> - Download-Links'><click:open_url:https://modrinth.com/plugin/bankaccounts/version/<version>><dark_gray>[<green>BankAccounts</green>]</dark_gray> <white>Eine neue Version <green><version></green> wurde veröffentlicht.</white><newline><gray>Bitte aktualisiere, um die neuesten Fehlerbehebungen und Funktionen zu erhalten.</gray><newline> <green>> Klicke, um das Update anzuzeigen<green></click></hover>"
+```
+</details>
+
+<details>
+<summary>
+
 ## Norwegian Bokmål (Norsk bokmål) `nb`</summary>
 
 ```yml
