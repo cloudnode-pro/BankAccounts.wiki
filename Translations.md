@@ -9,6 +9,9 @@ The languages are listed in alphabetical order.
 
 ```yaml
 command-usage: "<yellow>(!) Употреба:</yellow> <white>/<command> <arguments></white>"
+types:
+    0: Лична
+    1: Бизнес
 errors:
     no-accounts: "<red>(!) Нямате банкови сметки.</red>"
     no-permission: "<red>(!) Нямате право да използвате тази команда.</red>"
