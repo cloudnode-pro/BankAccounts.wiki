@@ -302,7 +302,7 @@ balance: |-
     <i><gray><click:copy_to_clipboard:<account-id>><hover:show_text:'Kliknij, aby skopiować ID konta'><account-id></hover></click></gray></i>
 list-accounts:
     header: "<green>Konta bankowe</green>"
-    entry: "<dark_gray>*</dark_gray> <gray><click:run_command:/bank balance <account-id>><hover:show_text:'<white><account></white><newline><gray><account-type><dark_gray>:</dark_gray> <green><balance-formatted></green></gray><newline><gray><account-id></gray><newline><gray>Kliknij, aby zobaczyć'></hover></click><account><dark_gray>:</dark_gray> <white><balance-short></white></gray>"
+    entry: "<dark_gray>*</dark_gray> <gray><click:run_command:/bank balance <account-id>><hover:show_text:'<white><account></white><newline><gray><account-type><dark_gray>:</dark_gray> <green><balance-formatted></green></gray><newline><gray><account-id></gray><newline><gray>Kliknij, aby zobaczyć'><account></hover></click><dark_gray>:</dark_gray> <white><balance-short></white></gray>"
 reload: "<green>(!) Konfiguracja pluginu została przeładowana</green>"
 account-created: "<green>(!) Pomyślnie utworzono konto typu <account-type>: <account></green> <click:run_command:/bank balance <account-id>><gray>Kliknij, aby zobaczyć</gray></click>"
 balance-set: "<green>(!) Pomyślnie ustawiono saldo konta <white><account></white> <gray>(konto typu <account-type>, <account-id>)</gray> na <white><balance-formatted></white></green>"
