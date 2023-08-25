@@ -48,7 +48,7 @@ balance: |-
     <i><gray><click:copy_to_clipboard:<account-id>><hover:show_text:'Копиране на идентификатора на сметката'><account-id></hover></click></gray></i>
 list-accounts:
     header: "<green>Банкови сметки</green>"
-    entry: "<dark_gray>*</dark_gray> <gray><click:run_command:/bank balance <account-id>><hover:show_text:'<white><account></white><newline><gray><account-type><dark_gray>:</dark_gray> <green><balance-formatted></green></gray><newline><gray><account-id></gray><newline><gray>Кликнете за преглед'></account></hover></click><dark_gray>:</dark_gray> <white><balance-short></white></gray>"
+    entry: "<dark_gray>*</dark_gray> <gray><click:run_command:/bank balance <account-id>><hover:show_text:'<white><account></white><newline><gray><account-type><dark_gray>:</dark_gray> <green><balance-formatted></green></gray><newline><gray><account-id></gray><newline><gray>Кликнете за преглед'><account></hover></click><dark_gray>:</dark_gray> <white><balance-short></white></gray>"
 reload: "<green>(!) Конфигурацията на плъгина е презаредена</green>"
 account-created: "<green>(!) Успешно създадена <account-type> сметка: <account></green> <click:run_command:/bank balance <account-id>><gray>Кликнете за преглед</gray></click>"
 balance-set: "<green>(!) Успешно зададен балансът на <white><account></white> <gray>(<account-type>, <account-id>)</gray> на <white><balance-formatted></white></green>"
