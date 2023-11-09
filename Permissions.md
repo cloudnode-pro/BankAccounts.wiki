@@ -13,6 +13,7 @@
 | `bank.pos.create`               | `pos`          | Create a new POS                                                                          | `default`         |
 | `bank.pos.use`                  |                | Buy items from a POS                                                                      | `default`         |
 | `bank.reload`                   | `reload`       | Reload the plugin                                                                         | `admin`           |
+| `bank.balance.other`                   | `balance`       | List and check others' balances                                                                         | `admin`           |
 | `bank.history.other`            | `transactions` | List transactions of accounts owned by another player                                     | `admin`           |
 | `bank.account.create.other`     | `create`       | Create a new account for another player                                                   | `admin`           |
 | `bank.account.create.bypass`    | `create`       | Bypass the maximum account limit                                                          | `admin`           |
