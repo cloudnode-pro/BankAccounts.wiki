@@ -89,6 +89,24 @@ Arguments:
 
 Check information about the account such as account owner and type.
 
+## `/bank freeze <account>`
+
+Aliases: `disable`, `block`.
+
+Arguments:
+ - `account` — Required. Account ID. The account to delete.
+
+Freeze a bank account. Frozen bank accounts cannot send and receive transactions, create POS, or be deleted.
+
+## `/bank unfreeze <account>`
+
+Aliases: `enable`, `unblock`.
+
+Arguments:
+ - `account` — Required. Account ID. The account to delete.
+
+Unfreeze a bank account.
+
 ## `/bank delete <account>`
 
 Arguments:
