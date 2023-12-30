@@ -94,7 +94,7 @@ Check information about the account such as account owner and type.
 Aliases: `disable`, `block`.
 
 Arguments:
- - `account` — Required. Account ID. The account to delete.
+ - `account` — Required. Account ID. The account to freeze.
 
 Freeze a bank account. Frozen bank accounts cannot send and receive transactions, create POS, or be deleted.
 
@@ -103,7 +103,7 @@ Freeze a bank account. Frozen bank accounts cannot send and receive transactions
 Aliases: `enable`, `unblock`.
 
 Arguments:
- - `account` — Required. Account ID. The account to delete.
+ - `account` — Required. Account ID. The account to unfreeze.
 
 Unfreeze a bank account.
 
