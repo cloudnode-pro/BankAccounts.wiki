@@ -89,6 +89,9 @@ Arguments:
 
 Check information about the account such as account owner and type.
 
+## `/bank baltop …`
+Alias to: [`/baltop`](#baltop-typepage-page)
+
 ## `/bank freeze <account>`
 
 Aliases: `disable`, `block`.
@@ -137,6 +140,14 @@ Rename an account.
 ## `/bank reload`
 
 Reload the plugin's configuration.
+
+# `/baltop [type|page] [page]`
+
+Arguments:
+ - `type` — Optional. One of: `personal`, `business` or `player` (players ranked by sum of all accounts)
+ - `page` — Optional. Number. The page number to get. Default `1`
+
+See the top balance leaderboard
 
 # `/pos <account> <price> [description]`
 
