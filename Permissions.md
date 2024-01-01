@@ -8,6 +8,7 @@
 | `bank.account.create`           | `create`             | Create a new account                                                                      | `default`         |
 | `bank.instrument.create`        | `instrument`         | Create an instrument (bank card)                                                          | `default`         |
 | `bank.whois`                    | `whois`              | Get basic information about an account                                                    | `default`         |
+| `bank.baltop`                   | `baltop`             | See the top balance leaderboard                                                           | `default`         |
 | `bank.set.name`                 | `setname`            | Set the name of an account                                                                | `default`         |
 | `bank.freeze`                   | `freeze`, `unfreeze` | Freeze and unfreeze an account                                                            | `default`         |
 | `bank.delete`                   | `delete`             | Delete an account                                                                         | `default`         |
