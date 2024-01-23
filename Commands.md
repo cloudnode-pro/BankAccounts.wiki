@@ -159,3 +159,69 @@ Arguments:
 Look at a chest with items and run this command. The chest will become a POS (Point of Sale). A player can right-click the POS with their bank card to see a preview of the items and purchase all items in the chest for the specified price.
 
 To remove the POS, the seller can right-click the chest and click the "Cancel" button. Or they can break the chest.
+
+# `/invoice`
+The main command for invoices (payment requests).
+
+## `/invoice help`
+
+Show all commands that you have permissions for.
+
+## `/invoice create <account> <amount> [description]`
+
+Arguments:
+ - `account` — Required. Account ID. The account that will receive the money.
+ - `amount` — Required. Number. The requested amount to be paid.
+ - `description` — Optional. Text. A description of the invoice (visible to both the buyer and seller)
+
+Create an invoice that any player can pay.
+
+## `/invoice create <account> <amount> [description] --player <player>`
+
+Arguments:
+ - `account` — Required. Account ID. The account that will receive the money.
+ - `amount` — Required. Number. The requested amount to be paid.
+ - `description` — Optional. Text. A description of the invoice (visible to both the buyer and seller)
+ - `player` — Optional. Player username. The player who can pay the invoice.
+
+Create an invoice for a specific player. They receive a message about the invoice upon creation. Except for admins, only they (and the seller) can see this invoice and only they can pay it.
+
+## `/invoice view <invoice>`
+
+Arguments:
+ - `invoice` — Required. Invoice ID. The invoice to show.
+
+Check the details of an invoice
+
+## `/invoice pay <invoice> <account>`
+
+Arguments:
+ - `invoice` — Required. Invoice ID. The invoice to pay.
+ - `account` — Required. Account ID. The account to use for the payment.
+
+Pay an invoice.
+
+## `/invoice send <invoice> <player>`
+
+Arguments:
+ - `invoice` — Required. Invoice ID. The invoice to send.
+ - `player` — Required. Player username. Player to whom to send
+
+Send an already-created invoice to a player. The player must have permission to view it for this to work. This just sends a message and can be used as a reminder.
+
+## `/invoice list [all|sent|received] [page]`
+
+Arguments:
+ - `type` — Optional. `all`, `sent` or `received`. Default `all`. Select what kind of invoices to list.
+ - `page` — Optional. Number. Default `1`. The page to show
+
+List invoices
+
+## `/invoice list [all|sent|received] [page] --player <player>`
+
+Arguments:
+ - `type` — Optional. `all`, `sent` or `received`. Default `all`. Select what kind of invoices to list.
+ - `page` — Optional. Number. Default `1`. The page to show.
+ - `player` — Optional. Player username. The player whose invoices are to be listed.
+
+List invoices of another player
