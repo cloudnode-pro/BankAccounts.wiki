@@ -169,6 +169,8 @@ Show all commands that you have permissions for.
 
 ## `/invoice create <account> <amount> [description]`
 
+Alias: `new`
+
 Arguments:
  - `account` — Required. Account ID. The account that will receive the money.
  - `amount` — Required. Number. The requested amount to be paid.
@@ -177,6 +179,8 @@ Arguments:
 Create an invoice that any player can pay.
 
 ## `/invoice create <account> <amount> [description] --player <player>`
+
+Alias: `new`
 
 Arguments:
  - `account` — Required. Account ID. The account that will receive the money.
@@ -187,6 +191,8 @@ Arguments:
 Create an invoice for a specific player. They receive a message about the invoice upon creation. Except for admins, only they (and the seller) can see this invoice and only they can pay it.
 
 ## `/invoice view <invoice>`
+
+Aliases: `details`, `check`, `show`
 
 Arguments:
  - `invoice` — Required. Invoice ID. The invoice to show.
@@ -201,7 +207,12 @@ Arguments:
 
 Pay an invoice.
 
+> [!NOTE]
+> This command uses the same permissions as the `/bank transfer …` command.
+
 ## `/invoice send <invoice> <player>`
+
+Alias: `remind`
 
 Arguments:
  - `invoice` — Required. Invoice ID. The invoice to send.
