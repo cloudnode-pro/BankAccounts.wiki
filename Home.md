@@ -9,6 +9,9 @@ Each player can have multiple independent bank accounts. You can have both perso
 ### Transactions history
 All bank transactions are logged and you can see your account's history using `/bank history`.
 
+### Payment requests (invoices)
+Lets you request money from players and track the payment status.
+
 ### POS and Bank Cards
 You can create a [Point of Sale](https://github.com/cloudnode-pro/BankAccounts/wiki/POS) which is a type of chest shop. Players can pay using they bank cards (`/bank card`).
 
