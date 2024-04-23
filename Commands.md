@@ -123,7 +123,7 @@ Aliases: `setbal`.
 
 Arguments:
  - `account` — Required. Account ID. The account to set the balance of.
- - `new-balance` — Required. Number. The new balance for the specified account. Any number is allowed. You use `Infinity` to give the account infinite ∞ money.
+ - `new-balance` — Required. Number. The new balance for the specified account. Any number is allowed. You can use `Infinity` to give the account infinite ∞ money.
 
 Change account balance.
 
@@ -233,6 +233,6 @@ List invoices
 Arguments:
  - `type` — Optional. `all`, `sent` or `received`. Default `all`. Select what kind of invoices to list.
  - `page` — Optional. Number. Default `1`. The page to show.
- - `player` — Optional. Player username. The player whose invoices are to be listed.
+ - `player` — Required. Player username. The player whose invoices are to be listed.
 
 List invoices of another player
