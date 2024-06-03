@@ -26,10 +26,9 @@
 | `bank.instrument.create.bypass`  | `instrument`         | Bypass the configuration option `instruments.require-item`                                | `admin`           |
 | `bank.set.balance`               | `setbalance`         | Set the balance of an account                                                             | `admin`           |
 | `bank.set.name.other`            | `setname`            | Set the name of an account owned by another player                                        | `admin`           |
-| `bank.set.name.personal`         | `setname`            | Allow renaming personal accounts (not recommended)                                        | `admin`           |
+| `bank.set.name.vault`            | `setname`            | Allow renaming Vault accounts (not recommended)                                           | `admin`           |
 | `bank.freeze.other`              | `freeze`, `unfreeze` | Freeze an account owned by another player                                                 | `admin`           |
 | `bank.delete.other`              | `delete`             | Delete an account owned by another player                                                 | `admin`           |
-| `bank.delete.personal`           | `delete`             | Bypass `prevent-close-last-personal`                                                      | `admin`           |
 | `bank.pos.create.other`          | `pos`                | Create a new POS for another player's account                                             | `admin`           |
 | `bank.pos.create.personal`       | `pos`                | Bypass config option `pos.allow-personal = false`                                         | `admin`           |
 | `bank.pos.use.other`             |                      | Buy items from a POS without being the card's account owner                               | `admin`           |
