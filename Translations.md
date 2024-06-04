@@ -1,5 +1,5 @@
 > [!WARNING]
-> These translations are outdated. We have planned a better way to handle translations. See #76.
+> These translations are outdated. We have planned a better way to handle translations. See [#76](https://github.com/cloudnode-pro/BankAccounts/issues/76).
 
 Here you can find translations of the plugin‘s messages that you can paste into your `config.yml` in the `messages` section. The translations are updated to the latest plugin version and may be incompatible with old versions. The translations may contain language errors or be inaccurate. If you find mistakes or would like to contribute a language, please feel free to do so.
 
