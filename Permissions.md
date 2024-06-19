@@ -22,6 +22,7 @@
 | `bank.history.other`             | `transactions`       | List transactions of accounts owned by another player                                     | `admin`           |
 | `bank.account.create.other`      | `create`             | Create a new account for another player                                                   | `admin`           |
 | `bank.account.create.bypass`     | `create`             | Bypass the maximum account limit                                                          | `admin`           |
+| `bank.account.create.vault`      | `create`             | Create Vault integration accounts (not recommended)                                       | `admin`           |
 | `bank.instrument.create.other`   | `instrument`         | Create an instrument for account you don't own. Also allows giving cards to other players | `admin`           |
 | `bank.instrument.create.bypass`  | `instrument`         | Bypass the configuration option `instruments.require-item`                                | `admin`           |
 | `bank.set.balance`               | `setbalance`         | Set the balance of an account                                                             | `admin`           |
@@ -29,6 +30,7 @@
 | `bank.set.name.vault`            | `setname`            | Allow renaming Vault accounts (not recommended)                                           | `admin`           |
 | `bank.freeze.other`              | `freeze`, `unfreeze` | Freeze an account owned by another player                                                 | `admin`           |
 | `bank.delete.other`              | `delete`             | Delete an account owned by another player                                                 | `admin`           |
+| `bank.delete.vault`              | `delete`             | Delete Vault integration accounts (not recommended)                                       | `admin`           |
 | `bank.pos.create.other`          | `pos`                | Create a new POS for another player's account                                             | `admin`           |
 | `bank.pos.create.personal`       | `pos`                | Bypass config option `pos.allow-personal = false`                                         | `admin`           |
 | `bank.pos.use.other`             |                      | Buy items from a POS without being the card's account owner                               | `admin`           |
