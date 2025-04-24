@@ -39,5 +39,5 @@
 | `bank.invoice.view.other`        | `invoice view`       | View an invoice you did not create or receive                                             | `admin`           |
 | `bank.invoice.pay.other`         | `invoice pay`        | Pay an invoice not sent to you                                                            | `admin`           |
 | `bank.invoice.pay.account-other` | `invoice pay`        | Pay an invoice using an account you don't own                                             | `admin`           |
-| `bank.invoice.send.other`        | `invoice sed`        | Send an invoice for which you are not the seller                                          | `admin`           |
+| `bank.invoice.send.other`        | `invoice send`        | Send an invoice for which you are not the seller                                          | `admin`           |
 | `bank.notify-update`             |                      | Get notified when a new version of the plugin is available                                | `admin`           |
