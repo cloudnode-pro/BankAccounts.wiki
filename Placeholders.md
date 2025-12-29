@@ -3,7 +3,7 @@ The _BankAccounts_ plugin provides the following _PlaceholderAPI_ placeholders.
 > [!IMPORTANT]
 > All placeholders must be enclosed in `%` and start with `bankaccounts_`; for example:
 > ```
-> %bankaccounts.balance%
+> %bankaccounts_balance%
 > ```
 > For simplicity, this wiki omits the `%` symbols and the `bankaccounts_` prefix—you should add those manually.
 
