@@ -1,0 +1,2 @@
+> [!NOTE]
+> New options are **not automatically added** to your configuration file. If an option is missing, the **default value** will be used. You can view the latest configuration file here: [config.yml](https://github.com/cloudnode-pro/BankAccounts/blob/master/src/main/resources/config.yml)
